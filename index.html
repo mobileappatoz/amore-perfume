@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMORE — Exclusive Perfume | عطور حصرية فاخرة</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#111111',
+            ivory:    '#F8F5EF',
+            gold:     '#C6A66B',
+            'gold-light': '#D4BC8A',
+            'gold-dark':  '#A8864A',
+            cream:    '#F7F5F0',
+            'warm-gray': '#89847C',
+            border:   '#D8CBB5',
+            richblack:'#1C1C1C'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"','Amiri','Georgia','serif'],
+            sans:  ['"Plus Jakarta Sans"','Cairo','sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23111%22/%3E%3Csvg x=%2222%22 y=%2214%22 width=%2256%22 height=%2272%22 viewBox=%22112 44 176 200%22%3E%3Cdefs%3E%3ClinearGradient id=%22amoreGold%22 gradientUnits=%22userSpaceOnUse%22 x1=%22120%22 y1=%2252%22 x2=%22280%22 y2=%22240%22%3E%3Cstop offset=%220%22 stop-color=%22%23E2CFA0%22/%3E%3Cstop offset=%22.5%22 stop-color=%22%23C6A66B%22/%3E%3Cstop offset=%221%22 stop-color=%22%23A8864A%22/%3E%3C/linearGradient%3E%3C/defs%3E%3CclipPath id=%22amoreClip%22%3E%3Crect x=%22120%22 y=%2284%22 width=%22160%22 height=%22130%22 rx=%2214%22/%3E%3C/clipPath%3E%0A%3Crect x=%22188%22 y=%2250%22 width=%2224%22 height=%2211%22 rx=%223%22 fill=%22url%28%23amoreGold%29%22/%3E%0A%3Crect x=%22176%22 y=%2261%22 width=%2248%22 height=%2223%22 rx=%223%22 fill=%22none%22 stroke=%22url%28%23amoreGold%29%22 stroke-width=%225%22/%3E%0A%3Crect x=%22120%22 y=%2284%22 width=%22160%22 height=%22130%22 rx=%2214%22 fill=%22none%22 stroke=%22url%28%23amoreGold%29%22 stroke-width=%226%22/%3E%0A%3Cg clip-path=%22url%28%23amoreClip%29%22%3E%3Cline x1=%22120%22 y1=%2284%22 x2=%22280%22 y2=%22214%22 stroke=%22url%28%23amoreGold%29%22 stroke-width=%223.5%22/%3E%3Cline x1=%22280%22 y1=%2284%22 x2=%22120%22 y2=%22214%22 stroke=%22url%28%23amoreGold%29%22 stroke-width=%223.5%22/%3E%3C/g%3E%0A%3Cpath d=%22M148 212 Q200 240 252 212%22 fill=%22none%22 stroke=%22url%28%23amoreGold%29%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3C/svg%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    /* ── Base ── */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: #111111; color: #F7F5F0; font-family: "Plus Jakarta Sans", Cairo, sans-serif; }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #111111; }
+    ::-webkit-scrollbar-thumb { background: #C6A66B; border-radius: 4px; }
+
+    /* ── Gold divider line ── */
+    .gold-line { width: 48px; height: 1px; background: #C6A66B; margin: 0 auto; }
+    .gold-line-left { width: 48px; height: 1px; background: #C6A66B; }
+
+    /* ── Animations ── */
+    @keyframes fadeUp   { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes fadeIn   { from{opacity:0} to{opacity:1} }
+    @keyframes shimmer  { 0%{background-position:-400px 0} 100%{background-position:400px 0} }
+    @keyframes spin     { to{transform:rotate(360deg)} }
+    .anim-up   { animation: fadeUp  0.6s ease forwards; }
+    .anim-in   { animation: fadeIn  0.4s ease forwards; }
+    .spinner   { animation: spin    0.8s linear infinite; }
+
+    /* ── Staggered delays ── */
+    .delay-1 { animation-delay:.1s; opacity:0; }
+    .delay-2 { animation-delay:.2s; opacity:0; }
+    .delay-3 { animation-delay:.3s; opacity:0; }
+    .delay-4 { animation-delay:.4s; opacity:0; }
+
+    /* ── Skeleton loader ── */
+    .skeleton {
+      background: linear-gradient(90deg,#1e1e1e 25%,#2a2a2a 50%,#1e1e1e 75%);
+      background-size: 400px 100%;
+      animation: shimmer 1.4s infinite;
+      border-radius: 6px;
+    }
+
+    /* ── Glass blur ── */
+    .glass { backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); }
+
+    /* ── Nav gold underline hover ── */
+    .nav-link { position:relative; }
+    .nav-link::after {
+      content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px;
+      background:#C6A66B; transition:width .3s ease;
+    }
+    .nav-link:hover::after { width:100%; }
+
+    /* ── Product card ── */
+    .product-card { transition: transform .3s ease, box-shadow .3s ease; }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+    .product-card .card-img img { transition: transform .5s ease; }
+    .product-card:hover .card-img img { transform: scale(1.06); }
+
+    /* ── Category card ── */
+    .cat-card { transition: all .3s ease; }
+    .cat-card:hover { transform: translateY(-3px); }
+
+    /* ── Button base ── */
+    .btn-gold {
+      background:#C6A66B; color:#111111; font-weight:700; letter-spacing:.04em;
+      transition: background .25s, transform .2s;
+    }
+    .btn-gold:hover { background:#D4BC8A; transform:translateY(-1px); }
+    .btn-outline-gold {
+      border:1px solid #C6A66B; color:#C6A66B; font-weight:600;
+      transition: background .25s, color .25s;
+    }
+    .btn-outline-gold:hover { background:#C6A66B; color:#111111; }
+
+    /* ── Ivory section ── */
+    .ivory-section { background:#F8F5EF; color:#1C1C1C; }
+    .ivory-section .text-warm { color:#89847C; }
+
+    /* ── Mobile menu ── */
+    #mobile-menu { transition: max-height .35s ease, opacity .3s ease; max-height:0; opacity:0; overflow:hidden; }
+    #mobile-menu.open { max-height:500px; opacity:1; }
+
+    /* ── Reduced motion ── */
+    @media (prefers-reduced-motion:reduce) {
+      *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+    }
+
+    /* ── View sections ── */
+    .view-section { min-height: 60vh; }
+  </style>
+</head>
+<body>
+<!-- AMORE logo sprite (inline, no external file) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="amoreGold" gradientUnits="userSpaceOnUse" x1="120" y1="52" x2="280" y2="240"><stop offset="0" stop-color="#E2CFA0"/><stop offset=".5" stop-color="#C6A66B"/><stop offset="1" stop-color="#A8864A"/></linearGradient><symbol id="amore-mark" viewBox="112 44 176 200"><clipPath id="amoreClip"><rect x="120" y="84" width="160" height="130" rx="14"/></clipPath>
+<rect x="188" y="50" width="24" height="11" rx="3" fill="url(#amoreGold)"/>
+<rect x="176" y="61" width="48" height="23" rx="3" fill="none" stroke="url(#amoreGold)" stroke-width="5"/>
+<rect x="120" y="84" width="160" height="130" rx="14" fill="none" stroke="url(#amoreGold)" stroke-width="6"/>
+<g clip-path="url(#amoreClip)"><line x1="120" y1="84" x2="280" y2="214" stroke="url(#amoreGold)" stroke-width="3.5"/><line x1="280" y1="84" x2="120" y2="214" stroke="url(#amoreGold)" stroke-width="3.5"/></g>
+<path d="M148 212 Q200 240 252 212" fill="none" stroke="url(#amoreGold)" stroke-width="6" stroke-linecap="round"/></symbol></defs></svg>
+
+
+<!-- ═══════════════════════════════════════════════════════ TOAST -->
+<div id="toast" class="fixed bottom-6 right-6 z-[999] transform translate-y-20 opacity-0 transition-all duration-300 bg-[#1C1C1C] text-[#C6A66B] border border-[#C6A66B]/40 px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 pointer-events-none">
+  <i data-lucide="check-circle" class="w-4 h-4 text-[#C6A66B] flex-shrink-0"></i>
+  <span id="toast-message" class="text-xs font-semibold"></span>
+</div>
+
+<!-- ═══════════════════════════════════════════════ ANNOUNCEMENT BAR -->
+<div class="bg-[#C6A66B] text-[#111111] text-[11px] py-2.5 px-4 text-center font-semibold tracking-widest uppercase">
+  <span id="announcement-text"></span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ NAVBAR -->
+<header id="navbar" class="sticky top-0 z-50 glass bg-[#111111]/95 border-b border-[#D8CBB5]/15">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between gap-6">
+
+    <!-- Logo (left on desktop) -->
+    <div onclick="switchView('home')" class="flex-shrink-0 cursor-pointer group">
+      <span dir="ltr" class="inline-flex items-center gap-3 transition-opacity duration-300 group-hover:opacity-80" aria-label="AMORE Exclusive Perfume"><svg class="h-11 w-10 flex-shrink-0" role="img" aria-hidden="true"><use href="#amore-mark"/></svg><span class="flex flex-col leading-none text-left"><span class="font-serif font-bold text-[22px] tracking-[0.28em]" style="background:linear-gradient(135deg,#E2CFA0,#C6A66B 55%,#A8864A);-webkit-background-clip:text;background-clip:text;color:transparent">AMORE</span><span class="text-[8px] tracking-[0.34em] mt-1.5 uppercase text-[#89847C]">Exclusive Perfume</span></span></span>
+    </div>
+
+    <!-- Desktop nav links (center) -->
+    <nav class="hidden lg:flex items-center gap-8 text-[13px] font-medium tracking-wide text-[#F7F5F0]">
+      <button onclick="switchView('home')" id="nav-home" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="switchView('shop')" id="nav-shop" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('men')" id="nav-men" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('women')" id="nav-women" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('unisex')" id="nav-unisex" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('offers')" id="nav-offers" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="scrollToContact()" id="nav-contact" class="nav-link hover:text-[#C6A66B] transition-colors"></button>
+    </nav>
+
+    <!-- Right controls -->
+    <div class="flex items-center gap-3">
+      <!-- Search toggle -->
+      <button onclick="toggleSearch()" class="p-2 text-[#89847C] hover:text-[#C6A66B] transition-colors" aria-label="Search">
+        <i data-lucide="search" class="w-5 h-5"></i>
+      </button>
+      <!-- Language -->
+      <button onclick="toggleLanguage()" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#D8CBB5]/30 text-[#89847C] hover:text-[#C6A66B] hover:border-[#C6A66B]/50 text-[11px] font-bold transition-all">
+        <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+        <span id="lang-btn-text">EN</span>
+      </button>
+      <!-- WhatsApp -->
+      <a href="https://wa.me/201149770420" target="_blank" class="p-2 text-[#25D366] hover:opacity-80 transition-opacity" aria-label="WhatsApp">
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+      </a>
+      <!-- Admin entry -->
+      <a href="admin.html" id="nav-admin-icon" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A66B]/30 text-[#C6A66B] hover:bg-[#C6A66B]/10 text-[11px] font-bold transition-all" title="Admin" aria-label="Admin">
+        <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+        <span id="nav-admin-text">Admin</span>
+      </a>
+      <!-- Cart -->
+      <button onclick="toggleCartDrawer(true)" class="relative p-2 text-[#F7F5F0] hover:text-[#C6A66B] transition-colors" aria-label="Cart">
+        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+        <span id="cart-badge" class="absolute -top-1 -right-1 bg-[#C6A66B] text-[#111111] text-[9px] font-bold rounded-full w-4 h-4 flex items-center justify-center hidden">0</span>
+      </button>
+      <!-- Hamburger -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-[#F7F5F0] hover:text-[#C6A66B] transition-colors" aria-label="Menu">
+        <i id="hamburger-icon" data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search bar (collapsible) -->
+  <div id="search-bar" class="hidden border-t border-[#D8CBB5]/10 bg-[#111111]">
+    <div class="max-w-2xl mx-auto px-5 py-3 flex items-center gap-3">
+      <i data-lucide="search" class="w-4 h-4 text-[#89847C] flex-shrink-0"></i>
+      <input id="header-search-input" type="text" oninput="handleHeaderSearch(this.value)"
+        class="flex-1 bg-transparent text-sm text-[#F7F5F0] placeholder-[#89847C] outline-none"
+        placeholder="Search perfumes, brands..." />
+      <button onclick="toggleSearch()" class="text-[#89847C] hover:text-[#F7F5F0]"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden bg-[#161616] border-t border-[#D8CBB5]/10">
+    <div class="px-5 py-4 space-y-1 text-sm font-medium text-[#F7F5F0]">
+      <button onclick="switchView('home');toggleMobileMenu()" id="mob-home" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="switchView('shop');toggleMobileMenu()" id="mob-shop" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('men');toggleMobileMenu()" id="mob-men" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('women');toggleMobileMenu()" id="mob-women" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('unisex');toggleMobileMenu()" id="mob-unisex" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="filterAndGoShop('offers');toggleMobileMenu()" id="mob-offers" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <button onclick="scrollToContact();toggleMobileMenu()" id="mob-contact" class="block w-full text-start py-2.5 px-3 rounded-lg hover:bg-[#C6A66B]/10 hover:text-[#C6A66B] transition-colors"></button>
+      <a href="admin.html" class="flex items-center gap-2 w-full py-2.5 px-3 rounded-lg text-[#C6A66B] hover:bg-[#C6A66B]/10 transition-colors">
+        <i data-lucide="shield-check" class="w-4 h-4"></i><span id="mob-admin">Admin</span>
+      </a>
+      <div class="pt-2 flex items-center gap-3 px-3">
+        <button onclick="toggleLanguage()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#D8CBB5]/30 text-[#89847C] text-xs font-bold">
+          <i data-lucide="globe" class="w-3.5 h-3.5"></i><span id="mob-lang">EN</span>
+        </button>
+        <a href="https://wa.me/201149770420" target="_blank" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366]/10 text-[#25D366] text-xs font-bold border border-[#25D366]/30">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════ MAIN CONTAINER -->
+<main id="app-container">
+
+<!-- ════════════════════════════════════════════════ HOME VIEW -->
+<div id="view-home" class="view-section">
+
+  <!-- ── HERO ── -->
+  <section class="relative overflow-hidden bg-[#0c0c0c]">
+    <div class="absolute inset-0" style="background:radial-gradient(ellipse at 75% 40%,rgba(198,166,107,.22),transparent 60%)"></div>
+    <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-10 lg:py-16 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div class="order-2 lg:order-1 text-center lg:text-start space-y-7">
+        <div class="anim-up delay-1 inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#C6A66B]/40 text-[#C6A66B] text-[10px] uppercase tracking-[.2em] font-semibold">
+          <span class="w-1 h-1 rounded-full bg-[#C6A66B] inline-block"></span>AMORE Haute Parfumerie<span class="w-1 h-1 rounded-full bg-[#C6A66B] inline-block"></span>
+        </div>
+        <h1 id="hero-title" class="anim-up delay-2 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#F7F5F0] leading-[1.12] tracking-tight"></h1>
+        <p id="hero-subtitle" class="anim-up delay-3 text-base sm:text-lg text-[#a8a398] max-w-xl mx-auto lg:mx-0 leading-relaxed font-light"></p>
+        <div class="anim-up delay-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <button onclick="switchView('shop')" class="btn-gold px-9 py-4 rounded-xl text-sm tracking-wide flex items-center gap-2 shadow-lg">
+            <span id="hero-cta"></span>
+            <i data-lucide="arrow-left" class="w-4 h-4 rtl:inline hidden"></i>
+            <i data-lucide="arrow-right" class="w-4 h-4 ltr:inline hidden"></i>
+          </button>
+          <button onclick="document.getElementById('bestsellers-section').scrollIntoView({behavior:'smooth'})" id="hero-bestsellers-btn" class="btn-outline-gold px-9 py-4 rounded-xl text-sm tracking-wide"></button>
+        </div>
+        <div class="anim-up delay-4 flex items-center justify-center lg:justify-start gap-8 pt-4 text-[#C6A66B]">
+          <div><p class="font-serif text-2xl font-bold">100%</p><p class="text-[10px] uppercase tracking-widest text-[#89847C]">Original</p></div>
+          <div class="w-px h-8 bg-[#C6A66B]/30"></div>
+          <div><p class="font-serif text-2xl font-bold">+15</p><p class="text-[10px] uppercase tracking-widest text-[#89847C]">Fragrances</p></div>
+          <div class="w-px h-8 bg-[#C6A66B]/30"></div>
+          <div><p class="font-serif text-2xl font-bold">24/7</p><p class="text-[10px] uppercase tracking-widest text-[#89847C]">WhatsApp</p></div>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2 relative anim-up delay-2">
+        <div class="absolute -inset-3 rounded-[28px] border border-[#C6A66B]/30"></div>
+        <img src="img/hero.jpg" alt="AMORE perfume" class="relative w-full max-h-[62vh] lg:max-h-[72vh] aspect-[4/5] object-cover rounded-3xl shadow-2xl shadow-black/60 mx-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CATEGORIES GRID ── -->
+  <section class="max-w-7xl mx-auto px-5 lg:px-8 py-20">
+    <div class="text-center space-y-4 mb-12">
+      <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">Collections</p>
+      <h2 id="cat-title" class="font-serif text-3xl sm:text-4xl font-bold text-[#F7F5F0]"></h2>
+      <div class="gold-line"></div>
+      <p id="cat-sub" class="text-[#89847C] text-sm max-w-md mx-auto mt-3"></p>
+    </div>
+    <div id="home-categories-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4"></div>
+  </section>
+
+  <!-- ── FEATURED MASTERPIECES (ivory bg) ── -->
+  <section class="ivory-section py-20">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 mb-12">
+        <div class="space-y-3">
+          <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">Featured</p>
+          <h2 id="featured-title" class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1C1C]"></h2>
+          <div class="gold-line-left"></div>
+          <p id="featured-sub" class="text-[#89847C] text-sm mt-2"></p>
+        </div>
+        <button onclick="switchView('shop')" id="see-all-btn"
+          class="flex-shrink-0 text-[11px] font-bold text-[#1C1C1C] border-b border-[#1C1C1C] pb-0.5 hover:text-[#C6A66B] hover:border-[#C6A66B] transition-colors flex items-center gap-1.5">
+        </button>
+      </div>
+      <div id="featured-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ── BEST SELLERS ── -->
+  <section id="bestsellers-section" class="py-20 bg-[#111111]">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center space-y-4 mb-12">
+        <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">Best Sellers</p>
+        <h2 id="bestsellers-title" class="font-serif text-3xl sm:text-4xl font-bold text-[#F7F5F0]"></h2>
+        <div class="gold-line"></div>
+        <p id="bestsellers-sub" class="text-[#89847C] text-sm mt-3"></p>
+      </div>
+      <div id="bestsellers-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ── WHY AMORE ── -->
+  <section class="ivory-section py-20">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center space-y-4 mb-14">
+        <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">Why Choose Us</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1C1C]" id="whyTitle"></h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center space-y-4 p-8 rounded-2xl bg-white border border-[#D8CBB5]/60 hover:border-[#C6A66B]/50 transition-colors">
+          <div class="w-14 h-14 rounded-full bg-[#C6A66B]/10 flex items-center justify-center mx-auto border border-[#C6A66B]/20">
+            <i data-lucide="truck" class="w-6 h-6 text-[#C6A66B]"></i>
+          </div>
+          <h3 id="trust-del-title" class="font-serif font-bold text-lg text-[#1C1C1C]"></h3>
+          <p id="trust-del-desc" class="text-[#89847C] text-xs leading-relaxed"></p>
+        </div>
+        <div class="text-center space-y-4 p-8 rounded-2xl bg-white border border-[#D8CBB5]/60 hover:border-[#C6A66B]/50 transition-colors">
+          <div class="w-14 h-14 rounded-full bg-[#C6A66B]/10 flex items-center justify-center mx-auto border border-[#C6A66B]/20">
+            <i data-lucide="shield-check" class="w-6 h-6 text-[#C6A66B]"></i>
+          </div>
+          <h3 id="trust-auth-title" class="font-serif font-bold text-lg text-[#1C1C1C]"></h3>
+          <p id="trust-auth-desc" class="text-[#89847C] text-xs leading-relaxed"></p>
+        </div>
+        <div class="text-center space-y-4 p-8 rounded-2xl bg-white border border-[#D8CBB5]/60 hover:border-[#C6A66B]/50 transition-colors">
+          <div class="w-14 h-14 rounded-full bg-[#C6A66B]/10 flex items-center justify-center mx-auto border border-[#C6A66B]/20">
+            <i data-lucide="headset" class="w-6 h-6 text-[#C6A66B]"></i>
+          </div>
+          <h3 id="trust-sup-title" class="font-serif font-bold text-lg text-[#1C1C1C]"></h3>
+          <p id="trust-sup-desc" class="text-[#89847C] text-xs leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BRAND STORY ── -->
+  <section id="story-section" class="py-20 lg:py-28 bg-[#111111] relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background:radial-gradient(ellipse at 20% 50%,#C6A66B 0%,transparent 60%)"></div>
+    <div class="relative max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <img src="img/story.jpg" alt="" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-3xl shadow-2xl shadow-black/60">
+      <div class="text-center md:text-start space-y-7">
+        <div class="inline-flex items-center gap-2 text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">
+          <span class="w-8 h-px bg-[#C6A66B] inline-block"></span>Our Story<span class="w-8 h-px bg-[#C6A66B] inline-block"></span>
+        </div>
+        <h2 id="story-title" class="font-serif text-3xl sm:text-5xl font-bold text-[#F7F5F0] leading-tight"></h2>
+        <p id="story-desc" class="text-[#a8a398] leading-relaxed text-base font-light"></p>
+        <button onclick="switchView('shop')" class="btn-gold px-8 py-3.5 rounded-xl text-sm inline-flex items-center gap-2">
+          <span id="story-cta-text">Explore Our Collection</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="ivory-section py-20">
+    <div class="max-w-3xl mx-auto px-5 lg:px-8">
+      <div class="text-center space-y-4 mb-12">
+        <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">FAQ</p>
+        <h2 class="font-serif text-3xl font-bold text-[#1C1C1C]" id="faqTitle"></h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="space-y-3" id="faq-container"></div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT / WHATSAPP ── -->
+  <section id="contact-section" class="py-20 bg-[#111111]">
+    <div class="max-w-2xl mx-auto px-5 text-center space-y-8">
+      <div class="space-y-4">
+        <p class="text-[#C6A66B] text-[10px] uppercase tracking-[.25em] font-semibold">Contact</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#F7F5F0]" id="contactTitle"></h2>
+        <div class="gold-line"></div>
+        <p class="text-[#89847C] text-sm" id="contactSub"></p>
+      </div>
+      <a href="https://wa.me/201149770420" target="_blank"
+        class="inline-flex items-center gap-3 bg-[#25D366] text-white font-bold px-10 py-4 rounded-xl text-sm hover:bg-[#20BD5A] transition-colors shadow-lg shadow-[#25D366]/20">
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+        <span id="contactWABtn">WhatsApp Us</span>
+      </a>
+      <div class="flex items-center justify-center gap-6 text-[#89847C] text-xs">
+        <span class="flex items-center gap-1.5"><i data-lucide="phone" class="w-3.5 h-3.5 text-[#C6A66B]"></i>+20 11 49770420</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#C6A66B]"></i>Cairo, Egypt</span>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /view-home -->
+
+<!-- ═══════════════════════════════════════════════ SHOP VIEW -->
+<div id="view-shop" class="view-section hidden py-10">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 space-y-8">
+
+    <!-- Shop header -->
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-6 border-b border-[#D8CBB5]/15">
+      <div>
+        <h1 id="shop-title" class="font-serif text-3xl font-bold text-[#F7F5F0]"></h1>
+        <p id="shop-result-count" class="text-[#89847C] text-xs mt-1"></p>
+      </div>
+      <div class="relative w-full sm:w-72">
+        <i data-lucide="search" class="w-4 h-4 absolute left-3 rtl:right-3 top-3 text-[#89847C]"></i>
+        <input id="shop-search-input" type="text" oninput="handleSearch(this.value)"
+          class="w-full bg-[#1A1A1A] border border-[#D8CBB5]/20 text-[#F7F5F0] text-sm rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:border-[#C6A66B] transition-colors placeholder-[#89847C]" />
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+      <!-- Sidebar filters -->
+      <aside class="bg-[#161616] border border-[#D8CBB5]/10 rounded-2xl p-6 h-fit space-y-6">
+        <div class="flex items-center justify-between border-b border-[#D8CBB5]/10 pb-4">
+          <span id="filter-title" class="text-[#C6A66B] font-semibold text-sm tracking-wide"></span>
+          <button onclick="resetFilters()" id="reset-filters-btn" class="text-[10px] text-[#89847C] hover:text-[#C6A66B] transition-colors font-medium"></button>
+        </div>
+        <!-- Categories -->
+        <div class="space-y-1.5">
+          <p id="filter-cat-label" class="text-[10px] font-bold uppercase tracking-widest text-[#89847C] mb-2"></p>
+          <div id="shop-category-list" class="space-y-1"></div>
+        </div>
+        <!-- Price -->
+        <div class="space-y-3 pt-4 border-t border-[#D8CBB5]/10">
+          <div class="flex justify-between text-xs text-[#89847C] font-medium">
+            <span id="filter-price-label"></span>
+            <span id="price-range-val" class="text-[#C6A66B] font-bold">15000 EGP</span>
+          </div>
+          <input id="price-range-input" type="range" min="500" max="15000" step="250" value="15000"
+            oninput="handlePriceRange(this.value)"
+            class="w-full h-1 accent-[#C6A66B] bg-[#2A2A2A] rounded-full" />
+        </div>
+        <!-- Sort -->
+        <div class="space-y-2 pt-4 border-t border-[#D8CBB5]/10">
+          <p id="sort-label" class="text-[10px] font-bold uppercase tracking-widest text-[#89847C]"></p>
+          <select id="sort-select" onchange="handleSort(this.value)"
+            class="w-full bg-[#1A1A1A] border border-[#D8CBB5]/20 text-[#F7F5F0] text-xs rounded-xl p-2.5 focus:outline-none focus:border-[#C6A66B]">
+            <option value="newest" id="sort-newest"></option>
+            <option value="priceLow" id="sort-low"></option>
+            <option value="priceHigh" id="sort-high"></option>
+            <option value="popular" id="sort-popular"></option>
+          </select>
+        </div>
+      </aside>
+
+      <!-- Products grid -->
+      <div class="lg:col-span-3">
+        <div id="shop-loading" class="text-center py-24 space-y-4">
+          <div class="w-8 h-8 border-2 border-[#C6A66B]/30 border-t-[#C6A66B] rounded-full spinner mx-auto"></div>
+          <p class="text-[#89847C] text-xs">Loading fragrances...</p>
+        </div>
+        <div id="shop-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="shop-empty-state" class="hidden text-center py-24 space-y-4 rounded-2xl border border-dashed border-[#D8CBB5]/20">
+          <i data-lucide="search-x" class="w-10 h-10 text-[#C6A66B]/40 mx-auto"></i>
+          <p id="empty-msg" class="text-[#89847C] text-sm"></p>
+          <button onclick="resetFilters()" id="empty-reset-btn" class="btn-gold px-6 py-2.5 rounded-xl text-xs"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /view-shop -->
+
+<!-- ═══════════════════════════════════════ PRODUCT DETAIL VIEW -->
+<div id="view-product-detail" class="view-section hidden py-12">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <button onclick="switchView('shop')" id="back-to-shop-btn"
+      class="flex items-center gap-2 text-[#89847C] hover:text-[#C6A66B] text-xs font-medium mb-10 transition-colors"></button>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+      <!-- Image -->
+      <div class="rounded-2xl overflow-hidden bg-[#161616] border border-[#D8CBB5]/10 aspect-square relative">
+        <img id="pd-image" src="" alt="" class="w-full h-full object-cover">
+        <span id="pd-badge" class="hidden absolute top-4 left-4 bg-[#C6A66B] text-[#111111] text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wide"></span>
+      </div>
+      <!-- Details -->
+      <div class="space-y-6">
+        <div>
+          <span id="pd-brand" class="text-[#C6A66B] text-[10px] uppercase tracking-[.2em] font-bold block mb-2"></span>
+          <h1 id="pd-name" class="font-serif text-3xl sm:text-4xl font-bold text-[#F7F5F0] leading-tight"></h1>
+        </div>
+        <div class="flex items-center gap-4 py-5 border-y border-[#D8CBB5]/10">
+          <span id="pd-price" class="font-serif text-3xl font-bold text-[#C6A66B]"></span>
+          <span id="pd-old-price" class="text-sm text-[#89847C] line-through hidden"></span>
+          <span id="pd-stock-badge" class="text-[10px] px-3 py-1 rounded-full font-bold"></span>
+        </div>
+        <p id="pd-desc" class="text-[#89847C] text-sm leading-relaxed font-light"></p>
+        <!-- Notes -->
+        <div class="bg-[#161616] border border-[#D8CBB5]/10 rounded-xl p-5 space-y-3">
+          <h3 id="pd-notes-title" class="text-[#C6A66B] text-xs font-bold uppercase tracking-wider"></h3>
+          <div class="grid grid-cols-3 gap-3 text-xs">
+            <div class="bg-[#111111] rounded-lg p-3">
+              <span id="pd-top-label" class="text-[#C6A66B] font-bold block mb-1 text-[10px] uppercase tracking-wide"></span>
+              <span id="pd-top-val" class="text-[#89847C]"></span>
+            </div>
+            <div class="bg-[#111111] rounded-lg p-3">
+              <span id="pd-heart-label" class="text-[#C6A66B] font-bold block mb-1 text-[10px] uppercase tracking-wide"></span>
+              <span id="pd-heart-val" class="text-[#89847C]"></span>
+            </div>
+            <div class="bg-[#111111] rounded-lg p-3">
+              <span id="pd-base-label" class="text-[#C6A66B] font-bold block mb-1 text-[10px] uppercase tracking-wide"></span>
+              <span id="pd-base-val" class="text-[#89847C]"></span>
+            </div>
+          </div>
+        </div>
+        <!-- Sizes -->
+        <div class="space-y-2">
+          <label id="pd-size-label" class="text-[10px] font-bold uppercase tracking-wider text-[#89847C] block"></label>
+          <div id="pd-size-options" class="flex flex-wrap gap-2"></div>
+        </div>
+        <!-- Qty + Add to cart -->
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <div class="flex items-center bg-[#161616] border border-[#D8CBB5]/15 rounded-xl overflow-hidden w-full sm:w-32">
+            <button onclick="adjustDetailQty(-1)" class="px-3 py-3 text-[#89847C] hover:text-[#C6A66B] transition-colors">
+              <i data-lucide="minus" class="w-4 h-4"></i>
+            </button>
+            <span id="pd-qty-val" class="flex-1 text-center font-bold text-sm text-[#F7F5F0]">1</span>
+            <button onclick="adjustDetailQty(1)" class="px-3 py-3 text-[#89847C] hover:text-[#C6A66B] transition-colors">
+              <i data-lucide="plus" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <button onclick="addDetailToCart()" id="pd-add-cart-btn" class="flex-1 btn-gold py-3.5 rounded-xl text-sm flex items-center justify-center gap-2">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span id="pd-add-cart-text"></span>
+          </button>
+        </div>
+        <button onclick="quickOrderCurrentDetailWA()" class="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold py-3.5 rounded-xl text-sm flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span id="pd-quick-wa-text"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div><!-- /view-product-detail -->
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════ FOOTER -->
+<footer class="bg-[#0D0D0D] border-t border-[#D8CBB5]/10 pt-16 pb-10 mt-0">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#D8CBB5]/10">
+      <!-- Brand -->
+      <div class="space-y-5">
+        <span dir="ltr" class="inline-flex items-center gap-3 " aria-label="AMORE Exclusive Perfume"><svg class="h-14 w-12 flex-shrink-0" role="img" aria-hidden="true"><use href="#amore-mark"/></svg><span class="flex flex-col leading-none text-left"><span class="font-serif font-bold text-[26px] tracking-[0.28em]" style="background:linear-gradient(135deg,#E2CFA0,#C6A66B 55%,#A8864A);-webkit-background-clip:text;background-clip:text;color:transparent">AMORE</span><span class="text-[9px] tracking-[0.34em] mt-2 uppercase text-[#89847C]">Exclusive Perfume</span></span></span>
+        <p id="footer-desc" class="text-[#89847C] text-xs leading-relaxed"></p>
+        <div class="flex gap-3">
+          <a href="https://wa.me/201149770420" target="_blank" class="w-8 h-8 rounded-full border border-[#D8CBB5]/20 flex items-center justify-center text-[#89847C] hover:border-[#C6A66B] hover:text-[#C6A66B] transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/201149770420" target="_blank" class="w-8 h-8 rounded-full border border-[#D8CBB5]/20 flex items-center justify-center text-[#89847C] hover:border-[#C6A66B] hover:text-[#C6A66B] transition-all">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+      <!-- Navigation -->
+      <div class="space-y-4">
+        <h4 id="footer-gold-links" class="font-serif font-bold text-[#F7F5F0] text-sm"></h4>
+        <ul class="space-y-2.5 text-xs text-[#89847C]">
+          <li><button onclick="switchView('home')" id="foot-nav-home" class="hover:text-[#C6A66B] transition-colors"></button></li>
+          <li><button onclick="switchView('shop')" id="foot-nav-shop" class="hover:text-[#C6A66B] transition-colors"></button></li>
+          <li><button onclick="scrollToStory()" id="foot-nav-about" class="hover:text-[#C6A66B] transition-colors"></button></li>
+          <li><button onclick="filterAndGoShop('offers')" id="foot-nav-offers" class="hover:text-[#C6A66B] transition-colors"></button></li>
+        </ul>
+      </div>
+      <!-- Contact -->
+      <div class="space-y-4">
+        <h4 id="footer-gold-contact" class="font-serif font-bold text-[#F7F5F0] text-sm"></h4>
+        <ul class="space-y-2.5 text-xs text-[#89847C]">
+          <li class="flex items-center gap-2"><i data-lucide="phone" class="w-3.5 h-3.5 text-[#C6A66B]"></i>+20 11 49770420</li>
+          <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#C6A66B]"></i>Cairo, Egypt</li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-[#25D366]"></i>
+            <a href="https://wa.me/201149770420" target="_blank" class="hover:text-[#C6A66B] transition-colors">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <!-- Hours -->
+      <div class="space-y-4">
+        <h4 id="footer-gold-hours" class="font-serif font-bold text-[#F7F5F0] text-sm"></h4>
+        <p id="footer-hours-desc" class="text-[#89847C] text-xs leading-relaxed"></p>
+        <a href="https://wa.me/201149770420" target="_blank"
+          class="inline-flex items-center gap-2 btn-gold px-5 py-2.5 rounded-xl text-xs">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span id="footer-wa-text">Order Now</span>
+        </a>
+      </div>
+    </div>
+    <!-- Bottom bar -->
+    <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-[10px] text-[#89847C]">
+      <p>© 2026 AMORE Exclusive Perfume. <span id="footer-rights"></span></p>
+      <div class="flex items-center gap-4">
+        <a href="https://wa.me/201149770420" target="_blank" class="hover:text-[#C6A66B] transition-colors">WhatsApp Support</a>
+        <a href="admin.html" class="flex items-center gap-1 text-[#89847C] hover:text-[#C6A66B] transition-colors">
+          <i data-lucide="lock" class="w-3 h-3"></i>
+          <span id="footer-admin-link">Admin</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/201149770420?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AMORE"
+  target="_blank"
+  class="fixed bottom-6 left-6 z-40 bg-[#25D366] text-white p-3.5 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center group">
+  <i data-lucide="message-circle" class="w-5 h-5"></i>
+  <span id="floating-wa-text" class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap text-xs font-bold px-0 group-hover:px-2"></span>
+</a>
+
+<!-- ══════════════════════════════════════════════ CART DRAWER -->
+<div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="toggleCartDrawer(false)"></div>
+  <div class="absolute inset-y-0 right-0 rtl:left-0 rtl:right-auto w-full max-w-md bg-[#161616] border-l border-[#D8CBB5]/10 shadow-2xl flex flex-col">
+    <div class="p-6 border-b border-[#D8CBB5]/10 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-[#C6A66B]"></i>
+        <h2 id="cart-drawer-title" class="font-serif text-xl font-bold text-[#F7F5F0]"></h2>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="text-[#89847C] hover:text-[#F7F5F0] transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+    <div id="cart-drawer-footer" class="p-6 border-t border-[#D8CBB5]/10 space-y-4 bg-[#111111] hidden">
+      <div class="flex justify-between items-center">
+        <span id="cart-subtotal-label" class="text-[#89847C] text-sm font-medium"></span>
+        <span id="cart-subtotal-val" class="font-serif text-xl font-bold text-[#C6A66B]"></span>
+      </div>
+      <button onclick="openCheckoutModal()" class="w-full btn-gold py-4 rounded-xl text-sm flex items-center justify-center gap-2">
+        <span id="cart-checkout-btn"></span>
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ CHECKOUT MODAL -->
+<div id="checkout-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
+  <div class="relative w-full max-w-lg bg-[#161616] border border-[#D8CBB5]/15 rounded-2xl p-7 space-y-6 shadow-2xl text-[#F7F5F0]">
+    <button onclick="closeCheckoutModal()" class="absolute top-4 right-4 rtl:left-4 rtl:right-auto text-[#89847C] hover:text-[#F7F5F0] transition-colors">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <div>
+      <h2 id="checkout-modal-title" class="font-serif text-2xl font-bold text-[#C6A66B]"></h2>
+      <p id="checkout-modal-notice" class="text-[#89847C] text-xs mt-1 leading-relaxed"></p>
+    </div>
+    <form onsubmit="handleCheckoutSubmit(event)" class="space-y-4">
+      <div>
+        <label id="lbl-cust-name" class="text-xs font-semibold text-[#89847C] block mb-1.5"></label>
+        <input id="checkout-name" type="text" required class="w-full bg-[#111111] border border-[#D8CBB5]/15 text-[#F7F5F0] text-sm rounded-xl px-4 py-3 focus:outline-none focus:border-[#C6A66B] transition-colors placeholder-[#89847C]/50" />
+      </div>
+      <div>
+        <label id="lbl-cust-phone" class="text-xs font-semibold text-[#89847C] block mb-1.5"></label>
+        <input id="checkout-phone" type="tel" required placeholder="01xxxxxxxx" class="w-full bg-[#111111] border border-[#D8CBB5]/15 text-[#F7F5F0] text-sm rounded-xl px-4 py-3 focus:outline-none focus:border-[#C6A66B] transition-colors placeholder-[#89847C]/50" />
+      </div>
+      <div>
+        <label id="lbl-cust-address" class="text-xs font-semibold text-[#89847C] block mb-1.5"></label>
+        <textarea id="checkout-address" required rows="2" class="w-full bg-[#111111] border border-[#D8CBB5]/15 text-[#F7F5F0] text-sm rounded-xl px-4 py-3 focus:outline-none focus:border-[#C6A66B] transition-colors resize-none placeholder-[#89847C]/50"></textarea>
+      </div>
+      <div>
+        <label id="lbl-cust-notes" class="text-xs font-semibold text-[#89847C] block mb-1.5"></label>
+        <input id="checkout-notes" type="text" class="w-full bg-[#111111] border border-[#D8CBB5]/15 text-[#F7F5F0] text-sm rounded-xl px-4 py-3 focus:outline-none focus:border-[#C6A66B] transition-colors placeholder-[#89847C]/50" />
+      </div>
+      <button type="submit" class="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold py-4 rounded-xl text-sm flex items-center justify-center gap-2 transition-colors shadow-lg">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span id="checkout-send-btn"></span>
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ QUICK VIEW MODAL -->
+<div id="quickview-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
+  <div class="relative w-full max-w-2xl bg-[#161616] border border-[#D8CBB5]/15 rounded-2xl p-6 shadow-2xl text-[#F7F5F0]">
+    <button onclick="closeQuickView()" class="absolute top-4 right-4 rtl:left-4 rtl:right-auto text-[#89847C] hover:text-[#F7F5F0] transition-colors">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+      <div class="aspect-square rounded-xl overflow-hidden bg-[#111111]">
+        <img id="qv-image" src="" alt="" class="w-full h-full object-cover">
+      </div>
+      <div class="space-y-4">
+        <span id="qv-brand" class="text-[#C6A66B] text-[10px] uppercase tracking-[.2em] font-bold"></span>
+        <h2 id="qv-name" class="font-serif text-2xl font-bold text-[#F7F5F0]"></h2>
+        <div id="qv-price" class="font-serif text-2xl font-bold text-[#C6A66B]"></div>
+        <p id="qv-desc" class="text-[#89847C] text-xs font-light leading-relaxed line-clamp-3"></p>
+        <div class="space-y-2.5 pt-2">
+          <button onclick="addQuickViewToCart()" id="qv-add-cart-btn" class="w-full btn-gold py-3 rounded-xl text-xs"></button>
+          <button onclick="quickOrderQVWA()" class="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp Order</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ FIREBASE SDK -->
+<script type="module">
+  import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+  import { getFirestore, collection, onSnapshot, query, orderBy } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+  const firebaseConfig = {
+    apiKey: "AIzaSyCC3Dy2fXKz5Gzups5An-LksUS5zpobWts",
+    authDomain: "amore-store-ea026.firebaseapp.com",
+    projectId: "amore-store-ea026",
+    storageBucket: "amore-store-ea026.firebasestorage.app",
+    messagingSenderId: "876313099255",
+    appId: "1:876313099255:web:d84d3cd17c94a3f6f54cf2"
+  };
+  let db = null, firebaseReady = false;
+  try {
+    const app = initializeApp(firebaseConfig);
+    db = getFirestore(app);
+    firebaseReady = true;
+  } catch(e) { console.warn('[AMORE] Firebase init failed:', e.message); }
+  window.__amoreFirestore = db;
+  window.__amoreFirebaseReady = firebaseReady;
+  window.__amoreFirestoreModules = { collection, onSnapshot, query, orderBy };
+  window.dispatchEvent(new CustomEvent('firebase-ready'));
+</script>
+
+<!-- ══════════════════════════════════════ APP LOGIC -->
+<script>
+const WHATSAPP_NUMBER = "201149770420";
+
+
+// ── IMAGE HELPER: bundled bottle photos, used when a product has no photo ──
+const CAT_IMG = {men:'img/men.jpg',women:'img/women.jpg',unisex:'img/unisex.jpg',oriental:'img/oriental.jpg',luxury:'img/luxury.jpg',offers:'img/offers.jpg',bestseller:'img/hero.jpg'};
+function imgOf(p){
+  if(!p) return 'img/unisex.jpg';
+  const i = p.image;
+  if(i && !/unsplash\.com/.test(i)) return i;
+  return CAT_IMG[p.category] || CAT_IMG[(p.categoryIds||[])[0]] || 'img/unisex.jpg';
+}
+document.addEventListener('error', function(e){
+  const el=e.target;
+  if(el && el.tagName==='IMG' && !el.dataset.fb){ el.dataset.fb='1'; el.src='img/unisex.jpg'; }
+}, true);
+
+// ── SEED DATA ──
+const SEED_PRODUCTS = [
+  { id:"seed_1", name_en:"Dior Sauvage Eau de Parfum", name_ar:"ديور سوفاج أو دي بارفان", brand:"Dior", category:"men", categoryIds:["men","bestseller"], price:3200, oldPrice:3800, sizes:["50ml","100ml"], stock:15, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Bergamot",heart:"Sichuan Pepper",base:"Ambroxan"}, desc_en:"A radically fresh composition dictated by a signature ring of manifesto.", desc_ar:"تركيبة فائقة الانتعاش تعبر عن الرجولة الحديثة والجاذبية." },
+  { id:"seed_2", name_en:"Paco Rabanne One Million", name_ar:"باكو رابان وان ميليون", brand:"Paco Rabanne", category:"men", categoryIds:["men","bestseller"], price:2450, oldPrice:2900, sizes:["100ml"], stock:20, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Blood Mandarin",heart:"Cinnamon",base:"Leather"}, desc_en:"High shine gold signature blend of spicy leather and amber.", desc_ar:"عطر النجاح والجاذبية بنفحات الجلود التابلية والعنبر." },
+  { id:"seed_3", name_en:"Louis Vuitton Imagination", name_ar:"لوي فيتون إيماجيناسيون", brand:"Louis Vuitton", category:"luxury", categoryIds:["men","luxury","unisex"], price:7800, oldPrice:null, sizes:["100ml"], stock:5, inStock:true, isFeatured:true, isBestSeller:false, image:"", notes:{top:"Citron",heart:"Ginger",base:"Black Tea"}, desc_en:"An ethereal key to freedom driven by black tea and luminous citrus.", desc_ar:"مفتاح خيالي للحرية بعبير الشاي الأسود والحمضيات النضرة." },
+  { id:"seed_4", name_en:"Xerjoff Erba Pura", name_ar:"زيرجوف إيربا بورا", brand:"Xerjoff", category:"unisex", categoryIds:["unisex","luxury","bestseller"], price:6100, oldPrice:6800, sizes:["100ml"], stock:8, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Sicilian Orange",heart:"Fruits",base:"White Musk"}, desc_en:"Delicious modern blend of Mediterranean citrus and sweet fruits.", desc_ar:"مزيج فاخر من الحمضيات الصقلية والفواكه مع المسك والعنبر." },
+  { id:"seed_5", name_en:"Lattafa Khamrah", name_ar:"لطافة خمرة", brand:"Lattafa", category:"oriental", categoryIds:["oriental","unisex","bestseller"], price:1450, oldPrice:1700, sizes:["100ml"], stock:25, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Cinnamon",heart:"Dates",base:"Vanilla"}, desc_en:"Warm gourmand sweet oriental fragrance with rich cinnamon and vanilla.", desc_ar:"عطر شرقي دافئ بنفحات القرفة والتمر والڤانيلا الفاخرة." },
+  { id:"seed_6", name_en:"Lattafa Khamrah Qahwa", name_ar:"لطافة خمرة قهوة", brand:"Lattafa", category:"oriental", categoryIds:["oriental","unisex","offers"], price:1600, oldPrice:1950, sizes:["100ml"], stock:12, inStock:true, isFeatured:false, isBestSeller:false, image:"", notes:{top:"Cardamom",heart:"Coffee",base:"Vanilla"}, desc_en:"Enhanced edition with rich Arabic roasted coffee notes.", desc_ar:"إصدار مُطور ممزوج بأرقى لمسات القهوة العربية المحمصة." },
+  { id:"seed_7", name_en:"Paco Rabanne Invictus", name_ar:"باكو رابان إنفيكتوس", brand:"Paco Rabanne", category:"men", categoryIds:["men"], price:2300, oldPrice:2700, sizes:["100ml"], stock:14, inStock:true, isFeatured:false, isBestSeller:false, image:"", notes:{top:"Sea Notes",heart:"Jasmine",base:"Guaiac Wood"}, desc_en:"Fresh woody notes inspired by athletic glory and invincible energy.", desc_ar:"عطر النصر والقوة بعبير البحار والأخشاب العطرية." },
+  { id:"seed_8", name_en:"Carolina Herrera Good Girl", name_ar:"كارولينا هيريرا جود جيرل", brand:"Carolina Herrera", category:"women", categoryIds:["women","bestseller"], price:3100, oldPrice:3600, sizes:["80ml"], stock:18, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Almond",heart:"Tuberose",base:"Cacao"}, desc_en:"Seductive blend of dark cacao and luminous white florals.", desc_ar:"مزيج جذاب يجمع بين الياسمين والكاكاو والڤانيلا." },
+  { id:"seed_9", name_en:"Lullaby Pink", name_ar:"لوللابي بينك", brand:"Fragrance World", category:"women", categoryIds:["women","offers"], price:1200, oldPrice:1500, sizes:["100ml"], stock:20, inStock:true, isFeatured:false, isBestSeller:false, image:"", notes:{top:"Peach",heart:"Rose",base:"Musk"}, desc_en:"A soft feminine floral with peach and rose.", desc_ar:"عطر نسائي ناعم بنفحات الخوخ والورود." },
+  { id:"seed_10", name_en:"Jean Paul Gaultier Scandal", name_ar:"جان بول غوتيه إسكاندال", brand:"JPG", category:"women", categoryIds:["women","offers"], price:2900, oldPrice:3400, sizes:["80ml"], stock:9, inStock:true, isFeatured:false, isBestSeller:false, image:"", notes:{top:"Blood Orange",heart:"Honey",base:"Patchouli"}, desc_en:"An elegant aura dirtied by the spirit of Paris night life.", desc_ar:"عبير أنثوي جذاب بنفحات العسل والبرتقال والباتشولي." },
+  { id:"seed_11", name_en:"Sugary", name_ar:"سوجاري", brand:"Lattafa", category:"women", categoryIds:["women","offers"], price:1100, oldPrice:1400, sizes:["100ml"], stock:30, inStock:true, isFeatured:false, isBestSeller:false, image:"", notes:{top:"Berry",heart:"Sugar",base:"Vanilla"}, desc_en:"Sweet gourmand fragrance with berry and vanilla notes.", desc_ar:"عطر حلو بنفحات التوت والسكر والڤانيلا." },
+  { id:"seed_12", name_en:"Maison Francis Kurkdjian Baccarat Rouge 540", name_ar:"باكارات روج 540", brand:"MFK", category:"unisex", categoryIds:["unisex","luxury","bestseller"], price:9500, oldPrice:11000, sizes:["70ml"], stock:4, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Saffron",heart:"Amberwood",base:"Cedar"}, desc_en:"Luminous poetic alchemy with amber floral woody breeze.", desc_ar:"أيقونة العطور الفاخرة تمزج الزعفران مع العنبر الكريستالي." },
+  { id:"seed_13", name_en:"Tom Ford Oud Wood", name_ar:"توم فورد أود وود", brand:"Tom Ford", category:"unisex", categoryIds:["unisex","luxury","oriental"], price:7200, oldPrice:8100, sizes:["100ml"], stock:7, inStock:true, isFeatured:true, isBestSeller:false, image:"", notes:{top:"Rare Oud",heart:"Cardamom",base:"Sandalwood"}, desc_en:"One of the rarest, most precious ingredients in perfumery.", desc_ar:"تجربة عطرية ملكية مستوحاة من أندر خشب العود والهيل." },
+  { id:"seed_14", name_en:"Versace Eros Eau de Parfum", name_ar:"فرزاتشي إيروس أو دي بارفان", brand:"Versace", category:"men", categoryIds:["men","bestseller"], price:2600, oldPrice:3100, sizes:["100ml"], stock:16, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Mint, Apple",heart:"Tonka Bean",base:"Vanilla"}, desc_en:"A scent that interprets sublime masculinity through a luminous aura.", desc_ar:"عطر الجاذبية الإغريقية بنفحات النعناع والڤانيلا." },
+  { id:"seed_15", name_en:"Chanel Bleu de Chanel Parfum", name_ar:"شانيل بلو دي شانيل بارفان", brand:"Chanel", category:"men", categoryIds:["men","luxury","bestseller"], price:4200, oldPrice:4800, sizes:["100ml"], stock:10, inStock:true, isFeatured:true, isBestSeller:true, image:"", notes:{top:"Lemon Zest",heart:"Lavender",base:"Sandalwood"}, desc_en:"A noble woody fragrance expressing strength and elegance.", desc_ar:"رمز الأناقة الكلاسيكية بعبير خشب الصندل والأرز." }
+];
+
+const CATEGORIES = [
+  {id:'all',   en:'All Fragrances',    ar:'جميع العطور'},
+  {id:'men',   en:"Men's",             ar:'رجالية'},
+  {id:'women', en:"Women's",           ar:'نسائية'},
+  {id:'unisex',en:'Unisex',            ar:'للجنسين'},
+  {id:'oriental',en:'Oriental & Oud',  ar:'شرقية وعود'},
+  {id:'luxury',en:'Luxury',            ar:'فاخرة'},
+  {id:'bestseller',en:'Best Sellers',  ar:'الأكثر مبيعاً'},
+  {id:'offers',en:'Special Offers',    ar:'العروض'}
+];
+
+const CAT_ICONS = { all:'layers', men:'user', women:'flower', unisex:'users', oriental:'flame', luxury:'gem', bestseller:'star', offers:'tag' };
+
+const I18N = {
+  en: {
+    announcement:"✦ Free Express Delivery on Orders Above 3,000 EGP — Egypt Wide",
+    navHome:"Home", navShop:"Shop", navMen:"Men", navWomen:"Women", navUnisex:"Unisex", navOffers:"Offers", navContact:"Contact",
+    heroTitle:"Discover Your\nSignature Scent",
+    heroSubtitle:"Luxury fragrances for every mood, every moment.",
+    heroCta:"Explore Collection", heroBestsellersBtn:"Shop Best Sellers",
+    catTitle:"Shop by Collection", catSub:"Explore signature scents tailored to every mood and preference.",
+    featuredTitle:"Curated Masterpieces", featuredSub:"Our finest handpicked selections.",
+    seeAll:"View All →",
+    bestsellersTitle:"Most Desired", bestsellersSub:"The signatures chosen by our most distinguished clientele.",
+    whyTitle:"The AMORE Promise",
+    storyTitle:"The Essence of AMORE",
+    storyDesc:"At AMORE, perfume is not merely a scent — it is an indelible portrait of memory, status, and refined taste. Every bottle in our curation represents peak artistic creation.",
+    faqTitle:"Frequently Asked Questions",
+    contactTitle:"We're Here For You", contactSub:"Reach us directly on WhatsApp for orders, recommendations, and support.",
+    contactWABtn:"Start a Conversation",
+    trustDelTitle:"Express Nationwide Delivery", trustDelDesc:"Safe, temperature-controlled shipping to your doorstep across all of Egypt.",
+    trustAuthTitle:"100% Authentic", trustAuthDesc:"Every fragrance is guaranteed genuine, sourced directly from top perfume houses.",
+    trustSupTitle:"Personal Concierge", trustSupDesc:"Expert fragrance consultation available 24/7 via WhatsApp.",
+    shopTitle:"Fragrance Catalogue", searchPlaceholder:"Search perfumes, brands, or notes…",
+    filtersTitle:"Filters", resetFilters:"Clear", categoryLabel:"Category",
+    priceLabel:"Max Price:", sortLabel:"Sort:", sortNewest:"Newest", sortLow:"Price ↑", sortHigh:"Price ↓", sortPopular:"Popular",
+    emptyMsg:"No fragrances match your filters.",
+    addToCart:"Add to Bag", quickWA:"Order via WhatsApp", outOfStock:"Out of Stock", inStock:"In Stock", egp:"EGP",
+    cartTitle:"Shopping Bag", subtotal:"Subtotal:", checkoutBtn:"Checkout via WhatsApp",
+    checkoutTitle:"Complete Your Order", checkoutNotice:"WhatsApp will open with your order details pre-filled. Press Send to confirm.",
+    lblCustName:"Full Name *", lblCustPhone:"Phone / WhatsApp *", lblCustAddress:"Delivery Address & City *",
+    lblCustNotes:"Special Instructions", checkoutSend:"Send Order on WhatsApp",
+    footerDesc:"The premier destination for luxury fragrances in Egypt.",
+    footerLinks:"Quick Links", footerContact:"Contact", footerHours:"Order Hours",
+    footerHoursDesc:"Available 24/7 on WhatsApp. We typically respond within minutes.",
+    footerWaText:"Order Now", footerRights:"All rights reserved.",
+    footerAbout:"Our Story", footerOffers:"Special Offers", footerAdmin:"Admin",
+    quickWAFloat:"Chat with Us",
+    faq: [
+      {q:"How do I place an order?", a:"Browse our catalogue, click 'Order via WhatsApp' on any product, and we'll confirm your order instantly."},
+      {q:"Do you deliver across Egypt?", a:"Yes — we deliver to all governorates across Egypt with express shipping options."},
+      {q:"Are all fragrances authentic?", a:"Absolutely. Every fragrance is 100% authentic, sourced from authorised distributors."},
+      {q:"What is your return policy?", a:"We accept returns within 3 days if the product is unopened and in original condition."}
+    ]
+  },
+  ar: {
+    announcement:"✦ توصيل سريع مجاني لطلبات أعلى من 3000 جنيه — لجميع محافظات مصر",
+    navHome:"الرئيسية", navShop:"المتجر", navMen:"رجالي", navWomen:"نسائي", navUnisex:"للجنسين", navOffers:"العروض", navContact:"تواصل معنا",
+    heroTitle:"اكتشف عطرك\nالمميز",
+    heroSubtitle:"عطور فاخرة لكل مزاج ولكل لحظة.",
+    heroCta:"استكشف التشكيلة", heroBestsellersBtn:"الأكثر مبيعاً",
+    catTitle:"تسوق حسب التشكيلة", catSub:"تصفح عطورنا المختارة بعناية لكل ذوق ومناسبة.",
+    featuredTitle:"تحف عطرية مختارة", featuredSub:"أفخر تشكيلاتنا المنتقاة بعناية.",
+    seeAll:"عرض الكل ←",
+    bestsellersTitle:"الأكثر طلباً", bestsellersSub:"العطور الأيقونية المفضلة لدى عملائنا المتميزين.",
+    whyTitle:"وعد AMORE",
+    storyTitle:"جوهر AMORE",
+    storyDesc:"في AMORE، لا نعتبر العطر مجرد عبق عابر، بل هو بصمة شخصية تعبر عن الذوق والرفاهية. نختار عطورنا بعناية لتناسب الشخصيات الاستثنائية.",
+    faqTitle:"الأسئلة الشائعة",
+    contactTitle:"نحن هنا من أجلك", contactSub:"تواصل معنا مباشرة على الواتساب للطلبات والاستفسارات والتوصيات.",
+    contactWABtn:"ابدأ المحادثة",
+    trustDelTitle:"توصيل سريع لكافة المحافظات", trustDelDesc:"شحن آمن ومحمي لضمان وصول عطرك بحالة ممتازة لباب منزلك.",
+    trustAuthTitle:"أصلي 100%", trustAuthDesc:"جميع عطورنا أصلية ومضمونة، من أفضل المصادر العالمية.",
+    trustSupTitle:"استشارات عطرية خاصة", trustSupDesc:"خبراؤنا متاحون 24/7 عبر الواتساب لمساعدتك في اختيار عطرك.",
+    shopTitle:"متجر العطور الحصرية", searchPlaceholder:"ابحث عن عطر أو ماركة أو مكونات…",
+    filtersTitle:"الفلاتر", resetFilters:"مسح", categoryLabel:"القسم",
+    priceLabel:"السعر الأقصى:", sortLabel:"ترتيب:", sortNewest:"الأحدث", sortLow:"السعر ↑", sortHigh:"السعر ↓", sortPopular:"الأشهر",
+    emptyMsg:"لا توجد عطور تطابق اختياراتك.",
+    addToCart:"إضافة للحقيبة", quickWA:"طلب واتساب", outOfStock:"نفذت الكمية", inStock:"متوفر", egp:"جنيه",
+    cartTitle:"حقيبة التسوق", subtotal:"الإجمالي:", checkoutBtn:"إتمام الطلب عبر الواتساب",
+    checkoutTitle:"تأكيد طلبك", checkoutNotice:"سيتم فتح الواتساب بتفاصيل طلبك. اضغط إرسال لتأكيد طلبك.",
+    lblCustName:"الاسم الكامل *", lblCustPhone:"رقم الهاتف / الواتساب *", lblCustAddress:"عنوان التوصيل والمحافظة *",
+    lblCustNotes:"ملاحظات خاصة", checkoutSend:"إرسال الطلب عبر الواتساب",
+    footerDesc:"الوجهة الأولى للعطور الفاخرة الأصيلة في مصر.",
+    footerLinks:"روابط سريعة", footerContact:"تواصل معنا", footerHours:"ساعات الطلبات",
+    footerHoursDesc:"متواجدون 24/7 على الواتساب. نرد في دقائق.",
+    footerWaText:"اطلب الآن", footerRights:"جميع الحقوق محفوظة.",
+    footerAbout:"قصتنا", footerOffers:"العروض الخاصة", footerAdmin:"المشرف",
+    quickWAFloat:"تواصل معنا",
+    faq: [
+      {q:"كيف أطلب؟", a:"تصفح المنتجات، اضغط 'طلب واتساب' على أي عطر، وسنؤكد طلبك فوراً."},
+      {q:"هل تتوفر التوصيل لجميع المحافظات؟", a:"نعم — نوصل لجميع محافظات مصر بخدمة شحن سريع."},
+      {q:"هل العطور أصلية؟", a:"بالتأكيد. جميع عطورنا أصلية 100% من أفضل الموردين المعتمدين."},
+      {q:"ما سياسة الإرجاع؟", a:"نقبل الإرجاع خلال 3 أيام إذا كان المنتج غير مفتوح وبحالته الأصلية."}
+    ]
+  }
+};
+
+// ── STATE ──
+let state = {
+  lang: localStorage.getItem('amore_lang') || 'ar',
+  view: 'home',
+  selectedProductId: null,
+  selectedCategory: 'all',
+  searchQuery: '',
+  maxPrice: 15000,
+  sortBy: 'newest',
+  cart: JSON.parse(localStorage.getItem('amore_cart')) || [],
+  products: [],
+  detailQty: 1,
+  detailSize: '100ml',
+  quickViewProduct: null,
+  firebaseLoaded: false,
+  mobileMenuOpen: false,
+  searchOpen: false
+};
+
+// ── INIT ──
+window.addEventListener('firebase-ready', async () => {
+  applyLanguage();
+  if (window.__amoreFirebaseReady && window.__amoreFirestore) {
+    loadProductsFromFirebase();
+  } else {
+    state.products = SEED_PRODUCTS;
+    document.getElementById('shop-loading').classList.add('hidden');
+    renderAll();
+  }
+  lucide.createIcons();
+});
+
+window.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => {
+    if (state.products.length === 0 && !state.firebaseLoaded) {
+      state.products = SEED_PRODUCTS;
+      applyLanguage();
+      document.getElementById('shop-loading').classList.add('hidden');
+      renderAll();
+      lucide.createIcons();
+    }
+  }, 3000);
+});
+
+// ── FIREBASE ──
+function loadProductsFromFirebase() {
+  const db = window.__amoreFirestore;
+  const { collection, onSnapshot, query, orderBy } = window.__amoreFirestoreModules;
+  const q = query(collection(db, 'products'), orderBy('createdAt', 'desc'));
+  onSnapshot(q, snap => {
+    const products = [];
+    snap.forEach(doc => { const d = doc.data(); if (d.inStock && d.stock > 0) products.push({id:doc.id,...d}); });
+    state.products = products.length > 0 ? products : SEED_PRODUCTS;
+    state.firebaseLoaded = true;
+    document.getElementById('shop-loading').classList.add('hidden');
+    renderAll();
+    if (state.view === 'shop') renderShop();
+    lucide.createIcons();
+  }, err => {
+    state.products = SEED_PRODUCTS;
+    document.getElementById('shop-loading').classList.add('hidden');
+    renderAll();
+    lucide.createIcons();
+  });
+}
+
+// ── LANGUAGE ──
+function toggleLanguage() {
+  state.lang = state.lang === 'ar' ? 'en' : 'ar';
+  localStorage.setItem('amore_lang', state.lang);
+  applyLanguage();
+  renderAll();
+  if (state.view === 'shop') renderShop();
+}
+
+function applyLanguage() {
+  const isAr = state.lang === 'ar';
+  document.documentElement.dir  = isAr ? 'rtl' : 'ltr';
+  document.documentElement.lang = state.lang;
+  const t = I18N[state.lang];
+  const s = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
+
+  document.getElementById('lang-btn-text').innerText = isAr ? 'EN' : 'عربي';
+  const mob = document.getElementById('mob-lang'); if(mob) mob.innerText = isAr?'EN':'عربي';
+
+  s('announcement-text', t.announcement);
+  s('nav-home', t.navHome); s('nav-shop', t.navShop); s('nav-men', t.navMen);
+  s('nav-women', t.navWomen); s('nav-unisex', t.navUnisex); s('nav-offers', t.navOffers); s('nav-contact', t.navContact);
+  s('mob-home', t.navHome); s('mob-shop', t.navShop); s('mob-men', t.navMen);
+  s('mob-women', t.navWomen); s('mob-unisex', t.navUnisex); s('mob-offers', t.navOffers); s('mob-contact', t.navContact);
+  s('hero-title', t.heroTitle); s('hero-subtitle', t.heroSubtitle); s('hero-cta', t.heroCta); s('hero-bestsellers-btn', t.heroBestsellersBtn);
+  s('cat-title', t.catTitle); s('cat-sub', t.catSub);
+  s('featured-title', t.featuredTitle); s('featured-sub', t.featuredSub); s('see-all-btn', t.seeAll);
+  s('bestsellers-title', t.bestsellersTitle); s('bestsellers-sub', t.bestsellersSub);
+  s('whyTitle', t.whyTitle); s('story-title', t.storyTitle); s('story-desc', t.storyDesc);
+  s('trust-del-title', t.trustDelTitle); s('trust-del-desc', t.trustDelDesc);
+  s('trust-auth-title', t.trustAuthTitle); s('trust-auth-desc', t.trustAuthDesc);
+  s('trust-sup-title', t.trustSupTitle); s('trust-sup-desc', t.trustSupDesc);
+  s('faqTitle', t.faqTitle); s('contactTitle', t.contactTitle); s('contactSub', t.contactSub); s('contactWABtn', t.contactWABtn);
+  s('shop-title', t.shopTitle);
+  const si = document.getElementById('shop-search-input'); if(si) si.placeholder = t.searchPlaceholder;
+  const hi = document.getElementById('header-search-input'); if(hi) hi.placeholder = t.searchPlaceholder;
+  s('filter-title', t.filtersTitle); s('reset-filters-btn', t.resetFilters); s('filter-cat-label', t.categoryLabel);
+  s('filter-price-label', t.priceLabel); s('sort-label', t.sortLabel);
+  s('sort-newest', t.sortNewest); s('sort-low', t.sortLow); s('sort-high', t.sortHigh); s('sort-popular', t.sortPopular);
+  s('empty-msg', t.emptyMsg); s('empty-reset-btn', t.resetFilters);
+  s('cart-drawer-title', t.cartTitle); s('cart-subtotal-label', t.subtotal); s('cart-checkout-btn', t.checkoutBtn);
+  s('checkout-modal-title', t.checkoutTitle); s('checkout-modal-notice', t.checkoutNotice);
+  s('lbl-cust-name', t.lblCustName); s('lbl-cust-phone', t.lblCustPhone);
+  s('lbl-cust-address', t.lblCustAddress); s('lbl-cust-notes', t.lblCustNotes); s('checkout-send-btn', t.checkoutSend);
+  s('footer-desc', t.footerDesc); s('footer-gold-links', t.footerLinks);
+  s('foot-nav-home', t.navHome); s('foot-nav-shop', t.navShop); s('foot-nav-about', t.footerAbout); s('foot-nav-offers', t.footerOffers);
+  s('footer-gold-contact', t.footerContact); s('footer-gold-hours', t.footerHours); s('footer-hours-desc', t.footerHoursDesc);
+  s('footer-wa-text', t.footerWaText); s('footer-rights', t.footerRights);
+  s('footer-admin-link', t.footerAdmin); s('nav-admin-text', t.footerAdmin); s('mob-admin', t.footerAdmin); s('floating-wa-text', t.quickWAFloat);
+
+  // FAQ
+  const faqEl = document.getElementById('faq-container');
+  if (faqEl) {
+    faqEl.innerHTML = t.faq.map((f, i) => `
+      <div class="border border-[#D8CBB5]/20 rounded-xl overflow-hidden">
+        <button onclick="toggleFaq(${i})" class="w-full text-start px-6 py-4 flex items-center justify-between gap-4 hover:bg-[#C6A66B]/5 transition-colors">
+          <span class="font-medium text-[#1C1C1C] text-sm">${f.q}</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-[#C6A66B] flex-shrink-0 faq-icon-${i} transition-transform duration-300"></i>
+        </button>
+        <div id="faq-ans-${i}" class="hidden px-6 pb-5">
+          <p class="text-[#89847C] text-sm leading-relaxed">${f.a}</p>
+        </div>
+      </div>
+    `).join('');
+    lucide.createIcons();
+  }
+}
+
+function toggleFaq(i) {
+  const ans = document.getElementById(`faq-ans-${i}`);
+  const icon = document.querySelector(`.faq-icon-${i}`);
+  const open = !ans.classList.contains('hidden');
+  ans.classList.toggle('hidden', open);
+  if (icon) icon.style.transform = open ? '' : 'rotate(180deg)';
+}
+
+// ── UI HELPERS ──
+function toggleMobileMenu() {
+  state.mobileMenuOpen = !state.mobileMenuOpen;
+  const menu = document.getElementById('mobile-menu');
+  const icon = document.getElementById('hamburger-icon');
+  menu.classList.toggle('open', state.mobileMenuOpen);
+  icon.setAttribute('data-lucide', state.mobileMenuOpen ? 'x' : 'menu');
+  lucide.createIcons();
+}
+
+function toggleSearch() {
+  state.searchOpen = !state.searchOpen;
+  const bar = document.getElementById('search-bar');
+  bar.classList.toggle('hidden', !state.searchOpen);
+  if (state.searchOpen) document.getElementById('header-search-input').focus();
+}
+
+function handleHeaderSearch(val) {
+  state.searchQuery = val;
+  if (state.view !== 'shop') switchView('shop');
+  else renderShop();
+}
+
+function filterAndGoShop(cat) {
+  state.selectedCategory = cat;
+  switchView('shop');
+}
+
+function scrollToStory() {
+  if (state.view !== 'home') switchView('home');
+  setTimeout(() => document.getElementById('story-section')?.scrollIntoView({behavior:'smooth'}), 100);
+}
+
+function scrollToContact() {
+  if (state.view !== 'home') switchView('home');
+  setTimeout(() => document.getElementById('contact-section')?.scrollIntoView({behavior:'smooth'}), 100);
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  document.getElementById('toast-message').innerText = msg;
+  t.classList.remove('translate-y-20','opacity-0');
+  setTimeout(() => t.classList.add('translate-y-20','opacity-0'), 3500);
+}
+
+// ── VIEW SWITCHER ──
+function switchView(viewName, productId = null) {
+  state.view = viewName;
+  if (productId) state.selectedProductId = productId;
+  document.querySelectorAll('.view-section').forEach(el => el.classList.add('hidden'));
+  const map = {product:'product-detail'};
+  document.getElementById(`view-${map[viewName]||viewName}`).classList.remove('hidden');
+  window.scrollTo(0,0);
+  if (viewName==='shop') renderShop();
+  if (viewName==='product') renderProductDetail();
+}
+
+// ── RENDER ALL ──
+function renderAll() {
+  renderCategoriesGrid();
+  renderFeatured();
+  renderBestsellers();
+  updateCartBadge();
+}
+
+// ── CATEGORIES GRID ──
+function renderCategoriesGrid() {
+  const grid = document.getElementById('home-categories-grid');
+  if (!grid) return;
+  grid.innerHTML = CATEGORIES.slice(1).map(cat => `
+    <div onclick="filterAndGoShop('${cat.id}')" class="cat-card group cursor-pointer relative overflow-hidden rounded-2xl aspect-[3/4] border border-[#D8CBB5]/15 hover:border-[#C6A66B]/60 transition-all">
+      <img src="${CAT_IMG[cat.id]||'img/unisex.jpg'}" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+      <p class="absolute bottom-3 inset-x-2 text-center font-serif text-sm font-semibold text-[#F7F5F0] group-hover:text-[#C6A66B] transition-colors leading-tight">${cat[state.lang]}</p>
+    </div>
+  `).join('');
+  lucide.createIcons();
+}
+
+// ── PRODUCT CARD HTML ──
+function createProductCardHTML(p, ivoryBg = false) {
+  const t = I18N[state.lang];
+  const name = state.lang === 'ar' ? p.name_ar : p.name_en;
+  const desc = state.lang === 'ar' ? (p.desc_ar||'') : (p.desc_en||'');
+  const available = p.inStock && p.stock > 0;
+  const bg = ivoryBg ? 'bg-white border-[#D8CBB5]/40 hover:border-[#C6A66B]/60' : 'bg-[#161616] border-[#D8CBB5]/10 hover:border-[#C6A66B]/40';
+  const nameCls = ivoryBg ? 'text-[#1C1C1C] hover:text-[#C6A66B]' : 'text-[#F7F5F0] hover:text-[#C6A66B]';
+  const descCls = ivoryBg ? 'text-[#89847C]' : 'text-[#89847C]';
+  const priceCls = 'text-[#C6A66B]';
+
+  return `
+    <div class="product-card rounded-2xl border ${bg} overflow-hidden flex flex-col">
+      <div class="card-img relative aspect-[4/5] overflow-hidden bg-[#111111]">
+        <img src="${imgOf(p)}"
+          alt="${name}" class="w-full h-full object-cover" loading="lazy">
+        <div class="absolute top-3 left-3 rtl:right-3 rtl:left-auto flex flex-col gap-1.5 z-10">
+          ${p.oldPrice ? `<span class="bg-[#C6A66B] text-[#111111] text-[9px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">SALE</span>` : ''}
+          ${p.isBestSeller ? `<span class="bg-[#111111]/80 text-[#C6A66B] text-[9px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-[#C6A66B]/40">★ BEST</span>` : ''}
+        </div>
+        <button onclick="openQuickView('${p.id}')"
+          class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-[#111111]/90 text-[#C6A66B] border border-[#C6A66B]/30 text-[10px] font-semibold px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap hover:bg-[#C6A66B] hover:text-[#111111] backdrop-blur-sm">
+          Quick View
+        </button>
+      </div>
+      <div class="p-5 flex flex-col flex-1 gap-3">
+        <div class="flex-1">
+          <span class="text-[#C6A66B] text-[9px] uppercase tracking-[.15em] font-bold block">${p.brand}</span>
+          <h3 onclick="switchView('product','${p.id}')" class="font-serif font-bold text-sm mt-1 cursor-pointer transition-colors line-clamp-1 ${nameCls}">${name}</h3>
+          <p class="text-xs mt-1 line-clamp-2 font-light ${descCls}">${desc}</p>
+        </div>
+        <div class="pt-3 border-t border-[#D8CBB5]/10 space-y-3">
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif font-bold text-base ${priceCls}">${p.price.toLocaleString()} ${t.egp}</span>
+            ${p.oldPrice ? `<span class="text-xs text-[#89847C] line-through">${p.oldPrice.toLocaleString()} ${t.egp}</span>` : ''}
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="addToCart('${p.id}')" ${!available?'disabled':''}
+              class="py-2.5 rounded-xl font-semibold text-[10px] flex items-center justify-center gap-1 transition-all ${available ? 'bg-[#C6A66B]/10 hover:bg-[#C6A66B] text-[#C6A66B] hover:text-[#111111] border border-[#C6A66B]/30' : 'bg-[#1A1A1A] text-[#89847C]/50 cursor-not-allowed border border-[#D8CBB5]/10'}">
+              <i data-lucide="shopping-bag" class="w-3 h-3"></i>
+              <span>${available ? t.addToCart : t.outOfStock}</span>
+            </button>
+            <button onclick="quickOrderWA('${p.id}')"
+              class="py-2.5 rounded-xl bg-[#25D366]/10 hover:bg-[#25D366] text-[#25D366] hover:text-white border border-[#25D366]/30 font-semibold text-[10px] flex items-center justify-center gap-1 transition-all">
+              <i data-lucide="message-circle" class="w-3 h-3"></i>
+              <span>${t.quickWA}</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderFeatured() {
+  const grid = document.getElementById('featured-products-grid');
+  if (!grid) return;
+  const featured = state.products.filter(p => p.isFeatured && p.inStock && p.stock > 0).slice(0, 4);
+  grid.innerHTML = featured.map(p => createProductCardHTML(p, true)).join('');
+  lucide.createIcons();
+}
+
+function renderBestsellers() {
+  const grid = document.getElementById('bestsellers-products-grid');
+  if (!grid) return;
+  const best = state.products.filter(p => p.isBestSeller && p.inStock && p.stock > 0).slice(0, 4);
+  grid.innerHTML = best.map(p => createProductCardHTML(p, false)).join('');
+  lucide.createIcons();
+}
+
+// ── SHOP ──
+function renderShop() {
+  const catList = document.getElementById('shop-category-list');
+  if (catList) {
+    catList.innerHTML = CATEGORIES.map(cat => `
+      <button onclick="state.selectedCategory='${cat.id}'; renderShop();"
+        class="w-full text-start px-3 py-2.5 rounded-lg text-xs font-medium transition-all flex items-center justify-between gap-2
+        ${state.selectedCategory===cat.id ? 'bg-[#C6A66B] text-[#111111] font-bold' : 'text-[#89847C] hover:bg-[#C6A66B]/10 hover:text-[#C6A66B]'}">
+        <div class="flex items-center gap-2">
+          <i data-lucide="${CAT_ICONS[cat.id]||'sparkles'}" class="w-3.5 h-3.5"></i>
+          <span>${cat[state.lang]}</span>
+        </div>
+        ${state.selectedCategory===cat.id ? '<i data-lucide="check" class="w-3 h-3"></i>' : ''}
+      </button>
+    `).join('');
+    lucide.createIcons();
+  }
+
+  const available = state.products.filter(p => p.inStock && p.stock > 0);
+  const filtered = available.filter(p => {
+    const cats = p.categoryIds || (p.category ? [p.category] : []);
+    if (state.selectedCategory !== 'all' && !cats.includes(state.selectedCategory)) return false;
+    if (state.searchQuery.trim()) {
+      const q = state.searchQuery.toLowerCase();
+      if (!(p.name_en||'').toLowerCase().includes(q) && !(p.name_ar||'').includes(q) && !(p.brand||'').toLowerCase().includes(q)) return false;
+    }
+    if (p.price > state.maxPrice) return false;
+    return true;
+  }).sort((a,b) => {
+    if (state.sortBy==='priceLow')  return a.price - b.price;
+    if (state.sortBy==='priceHigh') return b.price - a.price;
+    if (state.sortBy==='popular')   return (b.isBestSeller?1:0)-(a.isBestSeller?1:0);
+    return 0;
+  });
+
+  const rc = document.getElementById('shop-result-count');
+  if (rc) rc.innerText = `${filtered.length} ${state.lang==='ar'?'عطر متوفر':'fragrances available'}`;
+
+  const grid = document.getElementById('shop-products-grid');
+  const empty = document.getElementById('shop-empty-state');
+  if (filtered.length === 0) {
+    if (grid) grid.innerHTML = '';
+    if (empty) empty.classList.remove('hidden');
+  } else {
+    if (empty) empty.classList.add('hidden');
+    if (grid) {
+      grid.innerHTML = filtered.map(p => createProductCardHTML(p, false)).join('');
+      lucide.createIcons();
+    }
+  }
+}
+
+function handleSearch(val)       { state.searchQuery = val; renderShop(); }
+function handlePriceRange(val)   { state.maxPrice = Number(val); document.getElementById('price-range-val').innerText = `${val} ${I18N[state.lang].egp}`; renderShop(); }
+function handleSort(val)         { state.sortBy = val; renderShop(); }
+function resetFilters() {
+  state.selectedCategory='all'; state.searchQuery=''; state.maxPrice=15000; state.sortBy='newest';
+  const si = document.getElementById('shop-search-input'); if(si) si.value='';
+  const pi = document.getElementById('price-range-input'); if(pi) pi.value=15000;
+  document.getElementById('price-range-val').innerText = `15000 ${I18N[state.lang].egp}`;
+  renderShop();
+}
+function selectCategoryFilter(catId) { state.selectedCategory = catId; switchView('shop'); }
+
+// ── PRODUCT DETAIL ──
+function renderProductDetail() {
+  const p = state.products.find(item => item.id == state.selectedProductId) || state.products[0];
+  if (!p) return;
+  const t = I18N[state.lang];
+  document.getElementById('back-to-shop-btn').innerText = `← ${t.navShop}`;
+  document.getElementById('pd-image').src = imgOf(p);
+  document.getElementById('pd-brand').innerText = p.brand;
+  document.getElementById('pd-name').innerText = state.lang==='ar' ? p.name_ar : p.name_en;
+  document.getElementById('pd-price').innerText = `${(p.price||0).toLocaleString()} ${t.egp}`;
+  const op = document.getElementById('pd-old-price');
+  if (p.oldPrice) { op.innerText = `${p.oldPrice.toLocaleString()} ${t.egp}`; op.classList.remove('hidden'); } else op.classList.add('hidden');
+  const sb = document.getElementById('pd-stock-badge');
+  if (p.inStock && p.stock > 0) {
+    sb.innerText = `${t.inStock} (${p.stock})`; sb.className = 'text-[10px] px-3 py-1 rounded-full font-bold bg-green-900/40 text-green-400 border border-green-500/30';
+  } else {
+    sb.innerText = t.outOfStock; sb.className = 'text-[10px] px-3 py-1 rounded-full font-bold bg-red-900/40 text-red-400 border border-red-500/30';
+  }
+  document.getElementById('pd-desc').innerText = state.lang==='ar' ? (p.desc_ar||'') : (p.desc_en||'');
+  document.getElementById('pd-notes-title').innerText = state.lang==='ar' ? 'الهرم العطري' : 'Fragrance Notes';
+  document.getElementById('pd-top-label').innerText = state.lang==='ar' ? 'افتتاحية' : 'Top';
+  document.getElementById('pd-top-val').innerText = p.notes?.top || 'Fresh Citrus';
+  document.getElementById('pd-heart-label').innerText = state.lang==='ar' ? 'القلب' : 'Heart';
+  document.getElementById('pd-heart-val').innerText = p.notes?.heart || 'Spicy Floral';
+  document.getElementById('pd-base-label').innerText = state.lang==='ar' ? 'القاعدة' : 'Base';
+  document.getElementById('pd-base-val').innerText = p.notes?.base || 'Warm Amber';
+  document.getElementById('pd-size-label').innerText = state.lang==='ar' ? 'الحجم:' : 'Size:';
+  const sizes = p.sizes || ['100ml']; state.detailSize = sizes[0];
+  document.getElementById('pd-size-options').innerHTML = sizes.map(s => `
+    <button onclick="selectDetailSize('${s}',this)" class="pd-size-btn px-4 py-2 rounded-lg text-xs font-bold border transition-all ${s===state.detailSize ? 'bg-[#C6A66B] text-[#111111] border-[#C6A66B]' : 'bg-[#161616] text-[#89847C] border-[#D8CBB5]/15 hover:border-[#C6A66B]/50'}">${s}</button>
+  `).join('');
+  document.getElementById('pd-qty-val').innerText = state.detailQty;
+  document.getElementById('pd-add-cart-text').innerText = t.addToCart;
+  document.getElementById('pd-quick-wa-text').innerText = t.quickWA;
+  lucide.createIcons();
+}
+
+function selectDetailSize(size, btn) {
+  state.detailSize = size;
+  document.querySelectorAll('.pd-size-btn').forEach(b => b.className = 'pd-size-btn px-4 py-2 rounded-lg text-xs font-bold border bg-[#161616] text-[#89847C] border-[#D8CBB5]/15 hover:border-[#C6A66B]/50 transition-all');
+  btn.className = 'pd-size-btn px-4 py-2 rounded-lg text-xs font-bold border bg-[#C6A66B] text-[#111111] border-[#C6A66B] transition-all';
+}
+
+function adjustDetailQty(delta) { state.detailQty = Math.max(1, state.detailQty+delta); document.getElementById('pd-qty-val').innerText = state.detailQty; }
+function addDetailToCart() { const p = state.products.find(i => i.id==state.selectedProductId); if(p) addToCart(p.id,state.detailSize,state.detailQty); }
+function quickOrderCurrentDetailWA() { const p = state.products.find(i => i.id==state.selectedProductId); if(p) quickOrderWA(p.id,state.detailSize); }
+
+// ── CART ──
+function addToCart(productId, size='100ml', qty=1) {
+  const product = state.products.find(p => p.id==productId);
+  if (!product||!product.inStock||product.stock<=0) return;
+  const cid = `${product.id}-${size}`;
+  const ex = state.cart.find(i => i.cartItemId===cid);
+  if (ex) ex.quantity += qty;
+  else state.cart.push({cartItemId:cid, id:product.id, product, size, quantity:qty, price:product.price});
+  saveCart();
+  showToast(state.lang==='ar' ? 'تمت إضافة العطر للحقيبة.' : 'Added to shopping bag.');
+}
+
+function updateCartQty(cartItemId, delta) {
+  const item = state.cart.find(i => i.cartItemId===cartItemId);
+  if (!item) return;
+  item.quantity += delta;
+  if (item.quantity <= 0) state.cart = state.cart.filter(i => i.cartItemId!==cartItemId);
+  saveCart(); renderCartDrawerContent();
+}
+
+function saveCart() { localStorage.setItem('amore_cart', JSON.stringify(state.cart)); updateCartBadge(); }
+
+function updateCartBadge() {
+  const badge = document.getElementById('cart-badge');
+  const count = state.cart.reduce((a,b) => a+b.quantity, 0);
+  if (count > 0) { badge.innerText = count; badge.classList.remove('hidden'); } else badge.classList.add('hidden');
+}
+
+function toggleCartDrawer(open) {
+  const drawer = document.getElementById('cart-drawer');
+  if (open) { renderCartDrawerContent(); drawer.classList.remove('hidden'); } else drawer.classList.add('hidden');
+}
+
+function renderCartDrawerContent() {
+  const container = document.getElementById('cart-items-container');
+  const footer = document.getElementById('cart-drawer-footer');
+  const t = I18N[state.lang];
+  if (state.cart.length === 0) {
+    container.innerHTML = `<div class="flex flex-col items-center justify-center h-full text-center py-20 gap-4"><i data-lucide="shopping-bag" class="w-10 h-10 text-[#C6A66B]/30"></i><p class="text-[#89847C] text-sm">${state.lang==='ar'?'الحقيبة فارغة':'Shopping bag is empty'}</p></div>`;
+    footer.classList.add('hidden');
+    lucide.createIcons();
+    return;
+  }
+  footer.classList.remove('hidden');
+  let subtotal = 0;
+  container.innerHTML = state.cart.map(item => {
+    subtotal += item.price * item.quantity;
+    const name = state.lang==='ar' ? item.product.name_ar : item.product.name_en;
+    return `
+      <div class="flex gap-3 p-3 rounded-xl bg-[#111111] border border-[#D8CBB5]/10 items-start">
+        <img src="${imgOf(item.product)}" alt="" class="w-14 h-14 object-cover rounded-lg flex-shrink-0">
+        <div class="flex-1 min-w-0">
+          <p class="font-serif font-bold text-xs text-[#F7F5F0] line-clamp-1">${name}</p>
+          <p class="text-[10px] text-[#89847C]">${item.size}</p>
+          <p class="text-xs font-bold text-[#C6A66B] mt-0.5">${item.price.toLocaleString()} ${t.egp}</p>
+          <div class="flex items-center gap-3 mt-2">
+            <div class="flex items-center bg-[#161616] border border-[#D8CBB5]/10 rounded-lg">
+              <button onclick="updateCartQty('${item.cartItemId}',-1)" class="px-2 py-1 text-[#89847C] hover:text-[#C6A66B] text-xs transition-colors">−</button>
+              <span class="text-xs font-bold text-[#F7F5F0] px-2">${item.quantity}</span>
+              <button onclick="updateCartQty('${item.cartItemId}',1)" class="px-2 py-1 text-[#89847C] hover:text-[#C6A66B] text-xs transition-colors">+</button>
+            </div>
+            <button onclick="updateCartQty('${item.cartItemId}',-${item.quantity})" class="text-red-400/60 hover:text-red-400 text-[10px] transition-colors">Remove</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+  document.getElementById('cart-subtotal-val').innerText = `${subtotal.toLocaleString()} ${t.egp}`;
+}
+
+// ── CHECKOUT ──
+function openCheckoutModal() { toggleCartDrawer(false); document.getElementById('checkout-modal').classList.remove('hidden'); }
+function closeCheckoutModal() { document.getElementById('checkout-modal').classList.add('hidden'); }
+
+function handleCheckoutSubmit(e) {
+  e.preventDefault();
+  const name = document.getElementById('checkout-name').value.trim();
+  const phone = document.getElementById('checkout-phone').value.trim();
+  const address = document.getElementById('checkout-address').value.trim();
+  const notes = document.getElementById('checkout-notes').value.trim();
+  if (!name||!phone||!address) return;
+  const subtotal = state.cart.reduce((a,b) => a+(b.price*b.quantity), 0);
+  let text = state.lang==='ar'
+    ? `مرحباً AMORE 👑\nطلب جديد:\n\n👤 ${name}\n📞 ${phone}\n📍 ${address}\n\n🛒 العطور:\n${state.cart.map(i=>`• ${i.product.name_ar} (${i.size}) × ${i.quantity} = ${i.price*i.quantity} جنيه`).join('\n')}\n\n💰 الإجمالي: ${subtotal} جنيه${notes?`\n📝 ${notes}`:''}`
+    : `Hello AMORE 👑\nNew order:\n\n👤 ${name}\n📞 ${phone}\n📍 ${address}\n\n🛒 Items:\n${state.cart.map(i=>`• ${i.product.name_en} (${i.size}) × ${i.quantity} = ${i.price*i.quantity} EGP`).join('\n')}\n\n💰 Total: ${subtotal} EGP${notes?`\n📝 ${notes}`:''}`;
+  state.cart = []; saveCart(); closeCheckoutModal();
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+}
+
+function quickOrderWA(productId, size='100ml') {
+  const p = state.products.find(i => i.id==productId);
+  if (!p) return;
+  const text = state.lang==='ar'
+    ? `مرحباً AMORE 👑\nأود طلب:\n\n*${p.name_ar}*\nالحجم: ${size}\nالسعر: ${p.price} جنيه\n\nبرجاء التواصل لتأكيد التوصيل.`
+    : `Hello AMORE 👑\nI'd like to order:\n\n*${p.name_en}*\nSize: ${size}\nPrice: ${p.price} EGP\n\nPlease guide me to complete the order.`;
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+}
+
+// ── QUICK VIEW ──
+function openQuickView(productId) {
+  const p = state.products.find(i => i.id==productId);
+  if (!p) return;
+  state.quickViewProduct = p;
+  document.getElementById('qv-image').src = imgOf(p);
+  document.getElementById('qv-brand').innerText = p.brand;
+  document.getElementById('qv-name').innerText = state.lang==='ar' ? p.name_ar : p.name_en;
+  document.getElementById('qv-price').innerText = `${p.price.toLocaleString()} ${I18N[state.lang].egp}`;
+  document.getElementById('qv-desc').innerText = state.lang==='ar' ? (p.desc_ar||'') : (p.desc_en||'');
+  document.getElementById('qv-add-cart-btn').innerText = I18N[state.lang].addToCart;
+  document.getElementById('quickview-modal').classList.remove('hidden');
+}
+function closeQuickView() { document.getElementById('quickview-modal').classList.add('hidden'); }
+function addQuickViewToCart() { if(state.quickViewProduct){addToCart(state.quickViewProduct.id);closeQuickView();} }
+function quickOrderQVWA() { if(state.quickViewProduct){quickOrderWA(state.quickViewProduct.id);closeQuickView();} }
+
+</script>
+</body>
+</html>
